@@ -1,3 +1,16 @@
+# Data Section
+users = [
+    {"id": 1, "name": "Alice"},
+    {"id": 2, "name": "Bob"},
+]
+
+orders = [
+    {"user_id": 1, "total": 100},
+    {"user_id": 1, "total": 150},
+    {"user_id": 2, "total": 200},
+]
+
+
 # === 1. Join users with orders (15 points) ===
 
 

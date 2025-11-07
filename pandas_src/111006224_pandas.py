@@ -1,6 +1,19 @@
 # === 1. Create DataFrames (5 points) ===
 import pandas as pd
 
+# Data Section
+users = [
+    {"id": 1, "name": "Alice"},
+    {"id": 2, "name": "Bob"},
+]
+
+orders = [
+    {"user_id": 1, "total": 100},
+    {"user_id": 1, "total": 150},
+    {"user_id": 2, "total": 200},
+]
+
+
 
 print("✅ df_users:")
 print(df_users)
